@@ -1,0 +1,23 @@
+
+.card {
+  background-color: lightgrey;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  max-width: 900px;
+  margin: 12px auto; /* center and add spacing between cards */
+  color: #333333;
+}
+
+.card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.card p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+  color: #555555;
+  font-size: 1.05rem;
+}

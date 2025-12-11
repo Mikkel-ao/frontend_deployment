@@ -1,0 +1,7 @@
+.container {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 0;
+  width: 100%;
+  margin-top: -300px;   /* pulls content closer to header */
+}

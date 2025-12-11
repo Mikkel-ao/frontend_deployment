@@ -1,0 +1,16 @@
+/* src/pages/Trucks.module.css */
+
+.container {
+  display: grid;
+  grid-template-rows: auto;
+  gap: 0;
+  width: 100%;
+  margin-top: -100px;   /* same approach as Home/About section */
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
